@@ -1,0 +1,13 @@
+{
+  "name": "learn-javascript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local JavaScript and Node.js practice workspace",
+  "scripts": {
+    "start": "node init && node Basic/basic.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
